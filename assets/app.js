@@ -403,7 +403,7 @@
     <div class="card q-hero">${ring(q.pct, 130, "#f4b42a", "rgba(255,255,255,.12)")}
       <div><h2>${q.pct >= 90 ? "Vous êtes prêts pour l'audit." : `Prêt à ${q.pct} % pour votre audit de surveillance.`}</h2>
         <p>${q.ko ? `${q.ko} non-conformité${q.ko > 1 ? "s" : ""} majeure${q.ko > 1 ? "s" : ""} à lever en priorité. ` : ""}${q.todo} indicateur${q.todo > 1 ? "s" : ""} à compléter. ${q.na} indicateurs non applicables à votre activité.</p>
-        <div class="q-stats"><span class="chip mint">● ${q.ok} conformes</span><span class="chip sun">● ${q.todo} à compléter</span><span class="chip danger">● ${q.ko} non conformes</span><span class="chip">● ${q.na} non applicables</span></div></div>
+        <div class="q-stats"><span class="chip mint">● ${q.ok} conforme${q.ok > 1 ? "s" : ""}</span><span class="chip sun">● ${q.todo} à compléter</span><span class="chip danger">● ${q.ko} non conforme${q.ko > 1 ? "s" : ""}</span><span class="chip">● ${q.na} non applicables</span></div></div>
       <div class="q-countdown"><b>J-${left}</b><small>Audit de surveillance<br>${AUDIT_DATE.toLocaleDateString("fr-FR", { day: "numeric", month: "long", year: "numeric" })}</small></div></div>
     <div class="spacer"></div>
     <div class="card radar-card">${radar(scores)}
