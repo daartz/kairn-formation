@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kairn — Espace organisme</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cellipse cx='16' cy='26' rx='13' ry='5' fill='%2310261f'/%3E%3Cellipse cx='16' cy='17' rx='9' ry='4.5' fill='%23ff6a3d'/%3E%3Cellipse cx='16' cy='9' rx='5.5' ry='3.5' fill='%23f4b42a'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700;9..144,800&family=JetBrains+Mono:wght@400;600&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/base.css">
+<link rel="stylesheet" href="assets/app.css">
+</head>
+<body>
+<div class="shell">
+  <aside class="side" id="side">
+    <a class="logo" href="index.html">
+      <svg class="logo-mark" viewBox="0 0 32 32"><ellipse cx="16" cy="26" rx="13" ry="5" fill="#f5f1e8"/><ellipse cx="16" cy="17" rx="9" ry="4.5" fill="#ff6a3d"/><ellipse cx="16" cy="9" rx="5.5" ry="3.5" fill="#f4b42a"/></svg>
+      Kairn
+    </a>
+    <div class="org">
+      <div class="org-badge">AF</div>
+      <div><b>Atelier Formation</b><small id="plan-label">Formule Essentiel</small></div>
+    </div>
+    <nav class="side-nav" id="side-nav">
+      <span class="side-group">Pilotage</span>
+      <a href="#/tableau" data-r="tableau"><i>◐</i>Tableau de bord</a>
+      <a href="#/formations" data-r="formations"><i>❖</i>Formations</a>
+      <a href="#/sessions" data-r="sessions"><i>▦</i>Sessions</a>
+      <a href="#/stagiaires" data-r="stagiaires"><i>☺</i>Stagiaires</a>
+      <span class="side-group">Talents</span>
+      <a href="#/annonces" data-r="annonces"><i>✦</i>Annonces <em class="count" id="cnt-ann"></em></a>
+      <a href="#/formateurs" data-r="formateurs"><i>◉</i>CVthèque</a>
+      <span class="side-group">Qualité</span>
+      <a href="#/qualiopi" data-r="qualiopi"><i>✓</i>Contrôle Qualiopi <em class="count warn" id="cnt-q"></em></a>
+      <span class="side-group">Compte</span>
+      <a href="#/abonnement" data-r="abonnement"><i>◇</i>Abonnement</a>
+    </nav>
+    <div class="side-foot">
+      <div class="role-switch" id="role-switch">
+        <button data-role="of" class="on">Organisme</button>
+        <button data-role="fm">Formateur</button>
+      </div>
+      <button class="reset" id="reset">Réinitialiser la démo</button>
+    </div>
+  </aside>
+
+  <div class="main">
+    <header class="top">
+      <button class="burger" id="burger" aria-label="Menu">☰</button>
+      <button class="search" id="open-cmd"><span>⌕</span> Rechercher une session, un formateur, un indicateur… <kbd>Ctrl K</kbd></button>
+      <div class="top-right">
+        <span class="today mono" id="today"></span>
+        <div class="me">CB</div>
+      </div>
+    </header>
+    <section class="view" id="view"></section>
+  </div>
+</div>
+
+<div class="overlay" id="overlay"></div>
+<aside class="drawer" id="drawer"></aside>
+<div class="modal" id="modal"></div>
+<div class="cmd" id="cmd">
+  <div class="cmd-box">
+    <input id="cmd-input" placeholder="Tapez pour chercher… (formateur, session, indicateur, page)" autocomplete="off">
+    <div class="cmd-list" id="cmd-list"></div>
+  </div>
+</div>
+<div class="toasts" id="toasts"></div>
+
+<script src="assets/data.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>
