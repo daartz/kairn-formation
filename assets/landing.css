@@ -199,3 +199,4 @@ h2 { font-family: var(--display); font-size: clamp(36px, 5vw, 62px); line-height
 .price-note { text-align: center; color: var(--muted); font-size: 13px; margin-top: 28px; }
 @media (max-width: 1000px) { .pricing.four { grid-template-columns: 1fr 1fr; } .addon-grid { grid-template-columns: 1fr 1fr; } }
 @media (max-width: 600px) { .pricing.four, .addon-grid { grid-template-columns: 1fr; } }
+.foot small a { color: inherit; }
